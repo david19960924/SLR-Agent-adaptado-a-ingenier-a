@@ -1,0 +1,126 @@
+{
+  "sections": [
+    {
+      "name": "Abstract",
+      "instructions": "Write a structured abstract that summarizes the review using the PICOCM-Tech framework: Problem (the engineering or security problem/domain), Intervention/Technology (the AI, software, system, or security technique studied), Comparison (baselines, competing methods, or absence of a comparator), Outcome (technical and operational metrics), Context (application environment, platform, dataset, or deployment setting), and Method (SLR design, sources, eligibility, appraisal, and synthesis). Report the review objective, search period and sources, number of records and included studies when available, principal quantitative findings with units and evaluation conditions, evidence-quality/certainty results, limitations, and conclusion. Do not infer values that are absent from the run data or included studies.",
+      "rubric_criteria": [
+        "Explicitly identifies all six PICOCM-Tech components: Problem, Intervention/Technology, Comparison, Outcome, Context, and Method.",
+        "Reports the number of included studies and the search period, when these values are available in the review record.",
+        "Reports at least one principal quantitative result with its metric, value, and unit or evaluation basis, when reported by the studies.",
+        "States the evidence appraisal approach and summarizes the overall certainty or quality of evidence without overstating it.",
+        "Includes at least one review limitation and a conclusion that directly addresses the review objective."
+      ]
+    },
+    {
+      "name": "Introduction",
+      "instructions": "Introduce the technical domain and the problem addressed by the review. Explain its relevance to computer science, software/systems engineering, cybersecurity, or AI; describe the technical and operational consequences of the problem; summarize the state of practice; and identify the specific evidence gap that motivates a systematic review. Define the PICOCM-Tech components and state the review objective and research questions. Distinguish motivation from claims that will only be established by the results.",
+      "rubric_criteria": [
+        "Defines the target problem/domain and explains its relevance to an identifiable engineering or operational context.",
+        "Identifies a specific evidence gap and supports the need for a systematic review rather than only a general topic overview.",
+        "States an explicit review objective and at least one answerable research question.",
+        "Operationalizes the research question using the PICOCM-Tech components.",
+        "Defines the scope of technologies, systems, threats, or application contexts covered and excluded."
+      ]
+    },
+    {
+      "name": "Related Work",
+      "instructions": "Review prior systematic reviews, surveys, mapping studies, benchmarks, and influential technical approaches relevant to the topic. Compare their scope, search period, sources, research questions, technology coverage, evaluation dimensions, and limitations with the present review. Explain what this review adds, such as an updated evidence window, broader or narrower technical coverage, a different threat or deployment context, reproducibility analysis, resource-cost comparison, or ethical assessment. Do not present this section as a substitute for the systematic search.",
+      "rubric_criteria": [
+        "Identifies relevant prior reviews or surveys and provides bibliographic attribution where source data permit.",
+        "Compares at least two explicit dimensions of prior work, such as scope, dates, databases, technologies, datasets, or evaluation metrics.",
+        "Identifies limitations or coverage gaps in prior reviews that are relevant to the present research questions.",
+        "States the distinct contribution of the present review in terms that can be checked against its protocol and results."
+      ]
+    },
+    {
+      "name": "Methodology",
+      "instructions": "Describe the systematic literature review protocol in sufficient detail for replication. State the PICOCM-Tech question, information sources and platform/API used, search dates and coverage period, complete search strings, and any filters. Define inclusion and exclusion criteria, record deduplication, screening stages and decision rules, full-text retrieval, data extraction fields, quality/evidence appraisal procedures, and the synthesis method. Report automation and LLM assistance transparently, including model/tool names and versions when available, human review checkpoints, verification procedures, and handling of uncertain or unverifiable fields. Identify protocol deviations. Do not claim independent reviewers, tools, databases, or procedures that were not actually used. If PRISMA or another reporting guideline is followed, state the version and how it was applied; explain any adaptation for engineering evidence.",
+      "rubric_criteria": [
+        "Specifies the review protocol, PICOCM-Tech research question, search sources, search date, and publication-period coverage.",
+        "Provides at least one reproducible full search string and identifies the fields, filters, or API parameters used.",
+        "Defines explicit inclusion and exclusion criteria and describes deduplication, screening, and full-text selection stages.",
+        "Lists the principal data-extraction variables and explains how extracted values were checked, missing, or unverifiable data handled.",
+        "Describes the evidence-quality appraisal domains, scoring/certainty rules, and the synthesis procedure.",
+        "Discloses automation or LLM assistance, model/tool details when available, human oversight, and any protocol deviations."
+      ]
+    },
+    {
+      "name": "Results",
+      "instructions": "Present the review findings in the same order as the research questions. Report the study-selection flow with exact counts, the distribution of studies by year, venue, application domain, technology, dataset, and evaluation setting where data are available. Synthesize quantitative performance and operational metrics, preserving each study's experimental conditions and units. Relevant metrics may include accuracy, precision, recall/TPR, FPR, F1-score, ROC-AUC, PR-AUC, detection rate, false alarms per unit time, throughput (requests/s or packets/s), latency (ms), memory (MB/GB), energy (J or W), CPU/GPU utilization (%), model size (MB), and monetary cost. Do not compare incommensurable metrics or imply a pooled effect when no valid statistical pooling was performed. Report missing data, heterogeneity, and quality/certainty findings. Refer to the separately generated study-characteristics and GRADE tables where applicable.",
+      "rubric_criteria": [
+        "Reports study-selection counts for identified, deduplicated, screened, excluded, full-text assessed, and included records when available.",
+        "Summarizes the included evidence by relevant technical dimensions, including technology/method, application domain, dataset, and evaluation setting where extracted.",
+        "Reports quantitative outcomes with metric names, values, units, and relevant test conditions or dataset context.",
+        "Distinguishes results from individual studies and does not present narrative comparisons as pooled statistical estimates.",
+        "Reports missing or non-comparable measurements and summarizes the evidence-quality/certainty findings.",
+        "Uses the generated study-characteristics and evidence-quality tables as supporting results rather than inventing or manually altering their values."
+      ]
+    },
+    {
+      "name": "Study Characteristics",
+      "instructions": "Introduce and interpret the automatically generated table of included-study characteristics. Explain the meaning of the available fields (study design, population or target environment, intervention/technology, comparator, primary outcome, sample size, follow-up or evaluation duration, and TEC score when present). Describe notable distributions and missing fields without replacing, estimating, or silently correcting database-derived values. Treat the table as the authoritative structured summary of extracted study characteristics.",
+      "rubric_criteria": [
+        "Explicitly introduces the included-study characteristics table and explains the fields it contains.",
+        "Summarizes at least two observable distributions or patterns from the table when the extracted data support them.",
+        "Identifies missing, unspecified, or quarantined study-characteristic fields without guessing their values.",
+        "Does not contradict or alter the values displayed in the automatically generated table."
+      ]
+    },
+    {
+      "name": "GRADE Assessment",
+      "instructions": "Present and interpret the automatically generated evidence-quality table. Report the certainty classification and the assessed domains: risk of bias, inconsistency, indirectness, imprecision, and overall certainty (high, moderate, low, or very low, according to the implemented workflow). Explain the operational rules used to apply these domains to computer-science and engineering evidence, including the unit of assessment and any adaptations. GRADE originated in healthcare; therefore, do not imply that an engineering-specific validation exists unless it is independently established. Distinguish study-level methodological quality from certainty in a body of evidence, and acknowledge limitations when the implementation assigns certainty per study. Do not modify the generated table or infer missing ratings.",
+      "rubric_criteria": [
+        "Explicitly introduces the generated GRADE evidence-quality table and identifies the reported certainty categories.",
+        "Defines or references all five assessed domains: risk of bias, inconsistency, indirectness, imprecision, and overall certainty.",
+        "Explains how the appraisal domains were operationalized for engineering, cybersecurity, or AI studies.",
+        "Distinguishes study-level quality/risk-of-bias judgments from certainty in a body of evidence, or explicitly acknowledges the limitation if ratings are assigned per study.",
+        "Does not claim that GRADE is validated for the engineering domain unless supporting validation evidence is cited, and does not invent missing ratings."
+      ]
+    },
+    {
+      "name": "Discussion",
+      "instructions": "Interpret the findings against each research question and compare them with related work. Explain why observed differences may arise, considering datasets, data leakage, class imbalance, train/test splits, baselines, hyperparameter tuning, threat realism, deployment constraints, and metric definitions where relevant. Discuss implications for system design, software engineering, cybersecurity operations, model selection, deployment, and maintenance. Evaluate reproducibility, external validity, scalability, computational cost, and evidence certainty. Separate evidence-backed conclusions from hypotheses and identify limitations of both the primary studies and the review.",
+      "rubric_criteria": [
+        "Answers or synthesizes each stated research question using findings reported in the Results section.",
+        "Compares the review findings with relevant prior work and identifies agreements or discrepancies.",
+        "Discusses at least two technical factors that may affect cross-study comparability or validity.",
+        "Derives at least one explicit implication for engineering practice, system design, deployment, or security operations.",
+        "Discusses limitations of the included evidence and limitations of the review separately.",
+        "Avoids causal or superiority claims that are not supported by the study designs and reported measurements."
+      ]
+    },
+    {
+      "name": "Threat Model and Security Analysis",
+      "instructions": "For cybersecurity-focused reviews, define the protected assets, system boundaries, attack surface, adversary goals, capabilities, knowledge, access, and constraints. Classify relevant threats and attack scenarios (for example, DoS/DDoS, intrusion, malware, zero-day exploitation, APT, evasion, poisoning, model extraction, or adversarial examples) only where supported by the included studies. Explain the assumed defender capabilities, trust boundaries, deployment location, and security controls. Analyze whether evaluation datasets and test scenarios represent realistic adversaries and operational environments, and report detection and false-alarm metrics with their definitions and units. If the review is not cybersecurity-focused or the included studies do not report a threat model, state that explicitly rather than fabricating one.",
+      "rubric_criteria": [
+        "Identifies protected assets, system boundaries, attack surface, and adversary objectives when the evidence provides them.",
+        "Reports adversary capabilities, access assumptions, and attack scenarios, or explicitly marks these as unreported.",
+        "Connects evaluated threats and security controls to the datasets and experimental scenarios used by the included studies.",
+        "Reports relevant security metrics, including detection/TPR and FPR, with definitions, values, and units or denominators where available.",
+        "Assesses the realism and coverage of the threat model and identifies unsupported or unevaluated attack classes."
+      ]
+    },
+    {
+      "name": "Ethical Considerations",
+      "instructions": "Discuss ethical, legal, and societal issues relevant to the reviewed systems and datasets. Address privacy, consent and lawful data use, data minimization, sensitive attributes, representativeness, bias and disparate performance, explainability, accountability, human oversight, misuse or dual-use risks, and potential harms from false positives and false negatives. For AI systems, describe whether fairness, robustness, transparency, and governance were evaluated and which populations or stakeholders may be affected. Distinguish issues explicitly assessed by primary studies from issues inferred by the review authors. If the source studies provide no evidence on a topic, report it as unreported rather than assuming compliance.",
+      "rubric_criteria": [
+        "Addresses privacy and data-governance considerations relevant to the datasets or systems reviewed.",
+        "Reports whether bias, representativeness, fairness, or subgroup performance were evaluated, including unreported cases.",
+        "Discusses explainability, accountability, human oversight, or transparency where relevant to the reviewed AI systems.",
+        "Identifies plausible harms or misuse risks, including consequences of false positives and false negatives, when supported by the domain.",
+        "Separates ethics-related evidence reported by primary studies from the review authors' interpretation and does not assume compliance."
+      ]
+    },
+    {
+      "name": "Conclusions",
+      "instructions": "Provide a concise conclusion that directly answers the review objective and research questions. Summarize the strongest evidence-supported findings, the maturity and limitations of the evidence base, and the principal implications for computer-science and engineering practice. State concrete research priorities, such as realistic benchmarks, reproducible artifacts, stronger baselines, standardized metrics, resource reporting, robust threat models, or ethical evaluation, only where justified by the results. Do not introduce new studies, data, metrics, or claims.",
+      "rubric_criteria": [
+        "Directly answers the stated review objective and research questions.",
+        "Summarizes the principal findings without introducing new evidence or unsupported claims.",
+        "States the principal limitations or uncertainty affecting interpretation of the evidence.",
+        "Provides at least one actionable implication or future research priority grounded in the review findings."
+      ]
+    }
+  ],
+  "style_notes": "Use an academic style consistent with IEEE journal and conference manuscripts. Organize headings and subheadings clearly and use IEEE numeric citations and reference formatting when bibliographic data are available. Use precise, domain-appropriate terminology; define acronyms at first use and use them consistently. Prefer concise, evidence-based statements and distinguish measured results, author claims, and review-level interpretation. Report quantitative metrics with units, denominators, dataset/context, and evaluation conditions (for example, latency in ms, throughput in packets/s or requests/s, memory in MB/GB, energy in J, power in W, and rates in %). Preserve the metric definitions used by each study and avoid direct numerical comparisons when protocols or datasets are not comparable. Use consistent notation, SI units where applicable, and past tense for review procedures and observed study results; use present tense for established facts and implications. Do not fabricate citations, study counts, datasets, hardware specifications, statistical significance, or missing measurements. Follow PRISMA 2020 or an applicable engineering SLR reporting guideline only to the extent actually implemented, and describe adaptations transparently. Treat the generated study-characteristics and GRADE tables as data-driven outputs that must not be contradicted by the manuscript narrative."
+}

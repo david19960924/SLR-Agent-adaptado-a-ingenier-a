@@ -1,0 +1,26 @@
+__pycache__/
+*.py[cod]
+.env
+
+# Database files (run-generated)
+*.db
+*.db-shm
+*.db-wal
+*.sqlite
+
+.superpowers/
+dist/
+*.egg-info/
+outputs/
+.venv/
+
+.DS_Store
+uv.lock
+
+# Internal / superpowers-generated docs
+docs/superpowers/
+
+# Kaggle / external writeup drafts
+docs/k*.md
+docs/kaggle*.md
+docs/TODO.md

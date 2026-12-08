@@ -1,0 +1,107 @@
+{
+  "sections": [
+    {
+      "name": "Abstract",
+      "instructions": "Write a structured abstract of 200-300 words with these labeled parts: Background, Objective, Data Sources, Eligibility Criteria, Study Appraisal and Synthesis Methods, Results, Limitations, Conclusions. State the PICOCM-Tech components explicitly: P (Problem/Domain), I (Intervention/Technology), C (Comparator/Baseline), O (Outcomes/Metrics), Co (Context/Deployment environment), M (Methodology/Study design). Use only the counts and databases provided in the pipeline details.",
+      "rubric_criteria": [
+        "States all six PICOCM-Tech components (Problem, Intervention, Comparator, Outcomes, Context, Methodology) explicitly",
+        "Reports the number of included studies and the databases searched",
+        "Reports at least one quantitative result with its unit (e.g., %, ms, MB, F1-score)",
+        "Mentions the evidence quality assessment (GRADE and/or TEC score) in one sentence",
+        "States at least one limitation of the review",
+        "Uses the labeled structure Background, Objective, Data Sources, Eligibility, Methods, Results, Limitations, Conclusions"
+      ]
+    },
+    {
+      "name": "Introduction",
+      "instructions": "Describe the technical context and problem, justify why a systematic review is needed (evidence gap, fragmentation of results, heterogeneity of benchmarks or threat assumptions), and state the research questions (RQs) derived from the PICOCM-Tech elements. End with a short statement of the paper's contributions. Do not introduce results.",
+      "rubric_criteria": [
+        "Defines the technical problem and application domain in the first paragraph",
+        "Justifies the review with an explicit evidence gap or inconsistency in the literature",
+        "Lists numbered research questions (RQ1, RQ2, ...) aligned with the PICOCM-Tech components",
+        "States the contributions of the review as an explicit list or sentence",
+        "Does not report findings or numerical results"
+      ]
+    },
+    {
+      "name": "Related Work",
+      "instructions": "Position this review against existing surveys, systematic reviews and mapping studies on the same or adjacent topics. Differentiate by scope, time window, inclusion criteria, quality assessment method and depth of security or ethics analysis. Describe prior work in general terms without inventing specific citations, authors or figures.",
+      "rubric_criteria": [
+        "Identifies at least two categories of prior secondary studies (surveys, systematic reviews, mapping studies)",
+        "Explicitly states how this review differs in scope, period or methodology",
+        "Identifies at least one gap not covered by prior reviews",
+        "Does not contain invented author names, years or bracketed placeholders"
+      ]
+    },
+    {
+      "name": "Methodology",
+      "instructions": "Describe the SLR protocol following PRISMA 2020 and Kitchenham guidelines: research questions, PICOCM-Tech framing, eligibility criteria (inclusion and exclusion), information sources with date ranges, full search strings, deduplication, screening process, data extraction, quality assessment with GRADE and the Technical Evidence Core (TEC) framework, and synthesis method. Describe the AI-assisted pipeline accurately: which tasks were automated, which were verified, and which were subject to human override. Use only the facts supplied in the pipeline details.",
+      "rubric_criteria": [
+        "Lists explicit inclusion and exclusion criteria",
+        "Names every database searched with the date range",
+        "Provides at least one complete search string",
+        "Describes the screening and data extraction procedure including automated and human-verified steps",
+        "Describes the quality assessment instruments used (GRADE and TEC) and the scoring scale",
+        "States the synthesis approach (narrative or meta-analysis) and justifies it",
+        "Does not mention tools, reviewers or databases absent from the pipeline details"
+      ]
+    },
+    {
+      "name": "Results",
+      "instructions": "Report the PRISMA flow counts, the characteristics of included studies, quantitative performance metrics with units (e.g., accuracy %, F1-score, false positive rate %, latency ms, throughput requests/s, memory MB, energy J, training time h), the quality assessment results (GRADE certainty and TEC scores), and the narrative synthesis organized by research question. Reference the characteristics table and the quality table by name. Report only values present in the extracted data; do not fabricate numbers.",
+      "rubric_criteria": [
+        "Reports PRISMA flow counts (identified, duplicates removed, screened, excluded, included)",
+        "Summarizes study characteristics such as design, domain and sample or dataset size",
+        "Reports quantitative metrics with units and the dataset or benchmark where available",
+        "Presents GRADE certainty distribution and TEC score statistics for the corpus",
+        "Organizes the synthesis by research question",
+        "Notes heterogeneity of metrics or datasets that prevents direct comparison"
+      ]
+    },
+    {
+      "name": "Discussion",
+      "instructions": "Interpret the findings in light of the research questions and prior work. Discuss implications for engineering practice (design, deployment, integration, maintenance), trade-offs between performance, resource cost and security, and open problems. Discuss threats to the validity of the review (selection bias, LLM-assisted screening and extraction errors, publication bias, restriction to abstracts where applicable) and recommendations for future research.",
+      "rubric_criteria": [
+        "Answers each research question with a reference to the evidence",
+        "Discusses at least two practical implications for engineers or practitioners",
+        "Discusses at least one trade-off (e.g., accuracy vs. latency, security vs. resource cost)",
+        "Discusses at least two limitations or threats to validity of the review itself",
+        "Proposes concrete future research directions",
+        "Does not introduce evidence absent from the Results"
+      ]
+    },
+    {
+      "name": "Threat Model and Security Analysis",
+      "instructions": "Analyze the adversary models and security assumptions found in the included studies: adversary capabilities and knowledge (white-box, gray-box, black-box), attack surface, attack classes, defenses evaluated and their reported effectiveness. Relate this to TEC criterion TC7 (Threat Model). Identify studies with implicit or missing threat models and discuss the security risks of the reviewed technologies, including adversarial robustness, data poisoning, privacy leakage and supply-chain risks where supported by the evidence.",
+      "rubric_criteria": [
+        "Classifies adversary capabilities or knowledge assumptions found in the studies",
+        "Identifies the attack classes or attack surfaces addressed",
+        "Reports how many studies define an explicit threat model, using the TC7 scores",
+        "Describes defenses evaluated and their reported effectiveness with metrics and units where available",
+        "Identifies residual risks or unaddressed attack scenarios"
+      ]
+    },
+    {
+      "name": "Ethical Considerations",
+      "instructions": "Discuss ethical aspects of the reviewed technologies and of the review itself: algorithmic bias and fairness, privacy and data protection, transparency and explainability, dual-use risks, environmental cost, and accountability. Relate this to TEC criterion TC9 (Ethics and Bias) and TC8 (Resource Footprint). Disclose the use of a large language model in screening, extraction and drafting and the human oversight applied.",
+      "rubric_criteria": [
+        "Reports how many studies address ethics, bias or privacy, using the TC9 scores",
+        "Discusses at least two ethical risks such as bias, privacy, dual-use or lack of explainability",
+        "Discusses resource or environmental cost in connection with TC8",
+        "Discloses the use of an LLM in the review process and the human oversight applied",
+        "Provides recommendations for responsible development or deployment"
+      ]
+    },
+    {
+      "name": "Conclusions",
+      "instructions": "Summarize the main findings, answer the research questions briefly, state implications for practice and research, and identify priority gaps. Do not introduce new evidence or citations.",
+      "rubric_criteria": [
+        "Directly answers the research questions in summary form",
+        "Does not introduce new information or numerical results absent from the Results",
+        "States implications for engineering practice",
+        "Identifies at least one priority research gap"
+      ]
+    }
+  ],
+  "style_notes": "Follow IEEE manuscript conventions: numbered section headings, formal impersonal academic tone, past tense for methods and results, present tense for interpretation. Use precise technical terminology and define acronyms at first use (e.g., SLR, TEC, GRADE, PICOCM-Tech). Report every quantitative metric with its unit and dataset or benchmark (e.g., 94.2 % accuracy on CIC-IDS2017; 12 ms inference latency; 3.5 GB memory). Follow PRISMA 2020 reporting. Do not invent citations, authors, tools, figures or placeholders. Do not reference appendices or supplementary materials unless they exist."
+}

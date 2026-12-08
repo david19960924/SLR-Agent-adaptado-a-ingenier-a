@@ -1,0 +1,97 @@
+{
+  "sections": [
+    {
+      "name": "Abstract",
+      "instructions": "Provide a structured abstract with Background, Objectives, Methods (databases searched, TEC and GRADE frameworks used), Results, Limitations, and Conclusions.",
+      "rubric_criteria": [
+        "Includes PICO/PICOC components",
+        "Reports the number of studies and participants/datasets",
+        "States main findings with quantitative metrics (e.g., F1-score, accuracy)",
+        "Mentions limitations"
+      ]
+    },
+    {
+      "name": "Introduction",
+      "instructions": "Describe the rationale for the review, state the explicit research question in the reinterpreted PICO format (Problem, Intervention, Baseline, Metrics), and explain why this systematic review is needed in the cybersecurity/AI context.",
+      "rubric_criteria": [
+        "States explicit research question in engineering PICO format",
+        "Justifies need for the review with an evidence gap",
+        "Describes the target domain (e.g., IoT, Cloud, LLM security)"
+      ]
+    },
+    {
+      "name": "Related Work",
+      "instructions": "Differentiate this systematic review from previous surveys or literature reviews. Explain how this review applies strict methodological frameworks (TEC and GRADE) unlike prior work.",
+      "rubric_criteria": [
+        "Mentions at least 2 prior surveys or reviews",
+        "Explains the novelty of using TEC/GRADE in this domain"
+      ]
+    },
+    {
+      "name": "Methodology",
+      "instructions": "Describe the SLR protocol. Detail the databases searched, the exact search strings, the inclusion/exclusion criteria, and the data extraction process. Explain how the Technical Evidence Core (TEC) and GRADE frameworks were applied to assess quality.",
+      "rubric_criteria": [
+        "Specifies inclusion and exclusion criteria",
+        "Names all databases searched with date ranges",
+        "Provides at least one full search string",
+        "Explains the TEC 9-criteria assessment (0-2 scale)",
+        "Explains the GRADE assessment"
+      ]
+    },
+    {
+      "name": "Quality Assessment and Technical Evidence",
+      "instructions": "Evaluate the methodological quality of the included studies. Summarize the findings from the GRADE assessment (risk of bias, inconsistency, etc.) and the Technical Evidence Core (TEC) criteria (e.g., reproducibility, threat modeling, artifacts).",
+      "rubric_criteria": [
+        "Summarizes GRADE certainty ratings",
+        "Discusses TEC criteria (e.g., lack of open-source code, weak threat models)",
+        "Identifies common methodological weaknesses"
+      ]
+    },
+    {
+      "name": "Results and Study Characteristics",
+      "instructions": "Report study selection (refer to the PRISMA flow diagram), study characteristics, and the results of the synthesis. Use technical terminology precisely and report quantitative metrics with units.",
+      "rubric_criteria": [
+        "Mentions PRISMA flow counts (retrieved, screened, included)",
+        "Summarises characteristics of included studies",
+        "Reports performance metrics (e.g., F1, latency, FPR)"
+      ]
+    },
+    {
+      "name": "Threat Model and Security Analysis",
+      "instructions": "If applicable to the reviewed systems, describe the threat models used in the studies (adversary capabilities, attack surfaces, assumptions). Evaluate the consistency of security evaluations.",
+      "rubric_criteria": [
+        "Discusses adversarial threats (e.g., evasion, poisoning)",
+        "Mentions attack surfaces or assumptions",
+        "Evaluates if the studies used realistic threat models"
+      ]
+    },
+    {
+      "name": "Ethical Considerations",
+      "instructions": "Discuss the ethical implications of the AI/security systems reviewed. Include aspects like algorithmic bias, privacy concerns, transparency, and societal impacts (TEC9).",
+      "rubric_criteria": [
+        "Mentions data privacy or consent",
+        "Discusses algorithmic bias or fairness",
+        "Explains potential societal impacts"
+      ]
+    },
+    {
+      "name": "Discussion",
+      "instructions": "Interpret the results, discuss the limitations of the evidence (using the TEC/GRADE findings), and provide implications for practice and future research.",
+      "rubric_criteria": [
+        "Interprets findings in context of prior evidence",
+        "Discusses at least two limitations of the review",
+        "Addresses practical implications for cybersecurity engineers"
+      ]
+    },
+    {
+      "name": "Conclusions",
+      "instructions": "Provide a brief, clear conclusion about the main findings, answering the research question directly. Do not introduce new evidence.",
+      "rubric_criteria": [
+        "Directly answers the research question",
+        "Does not introduce new information",
+        "States implications for future research"
+      ]
+    }
+  ],
+  "style_notes": "Follow PRISMA 2020 reporting guidelines. Write in an academic style appropriate for engineering venues (IEEE, ACM). Use technical terminology precisely. Report quantitative metrics with units (e.g., ms, %, F1-score). Do not use biomedical terminology."
+}
